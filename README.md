@@ -1,19 +1,19 @@
 # 쏙메모 (SSOKMEMO) — Windows 앱 배포
 
 쏙메모는 **화면 오른쪽 가장자리에 붙어 있다가 마우스를 대면 쏙 나오는 메모 앱**입니다.
-이 저장소는 Windows용 설치 파일만 올려 두는 곳이고, 쏙메모 소스 코드는 들어 있지 않습니다.
+이 저장소는 Windows용 앱 내려받기 안내를 두는 곳이고, 쏙메모 소스 코드는 들어 있지 않습니다.
 
 - 웹으로 바로 쓰기: <https://ssokmemo.onrender.com>
-- 최신 버전: **v1.0.0** (Windows 10 / 11, 64비트)
 
-## 내려받기
+## 내려받기 (Windows 10 / 11 64비트)
 
 | 파일 | 설명 | 크기 |
 | --- | --- | --- |
-| [SSOKMEMO-Setup-1.0.0.exe](https://github.com/john-boop79/ssokmemo-releases/releases/download/v1.0.0/SSOKMEMO-Setup-1.0.0.exe) | 설치 프로그램. 시작 메뉴·바탕화면 바로가기와 제거 항목을 만듭니다. | 116 MB |
-| [SSOKMEMO-Portable-1.0.0.exe](https://github.com/john-boop79/ssokmemo-releases/releases/download/v1.0.0/SSOKMEMO-Portable-1.0.0.exe) | 무설치 포터블. 내려받은 파일을 그냥 실행하면 됩니다. | 76 MB |
+| [SSOKMEMO-Setup-1.0.0.exe](https://ssokmemo.onrender.com/download/SSOKMEMO-Setup-1.0.0.exe) | 설치 프로그램. 시작 메뉴·바탕화면 바로가기와 제거 항목을 만듭니다. | 116 MB (110 MiB) |
+| [SSOKMEMO-Portable-1.0.0.exe](https://ssokmemo.onrender.com/download/SSOKMEMO-Portable-1.0.0.exe) | 무설치 포터블. 내려받은 파일을 그냥 실행하면 됩니다. | 76 MB (72 MiB) |
 
 두 파일 모두 같은 앱입니다. 한 번만 쓰거나 회사 PC처럼 설치가 막혀 있으면 **포터블**, 계속 쓰려면 **설치판**을 고르세요.
+최신 버전 안내와 바뀐 점은 [Releases](https://github.com/john-boop79/ssokmemo-releases/releases) 에 있습니다.
 
 ### 파일 확인값 (SHA-256)
 
@@ -48,5 +48,7 @@ e1e8a63101c6506d51e2b8f7217f6e38ed16f1544f796fe6decc86f47fd12719  SSOKMEMO-Setup
 
 - 이 앱은 <https://ssokmemo.onrender.com> 화면을 그대로 띄우는 데스크톱 창입니다. 서버가 점검 중이거나
   잠들어 있으면 화면이 늦게 뜰 수 있습니다.
+- 내려받기 주소는 쏙메모 서버가 직접 설치 파일을 내려 줍니다. 설치 파일은 40MB 조각으로 나눠 두고
+  내려받을 때 이어 붙이는 방식이라, GitHub 릴리스 자산에는 파일을 따로 올려 두지 않았습니다.
 - 무료 플랜은 인덱스 5개·메모당 사진 1장까지이고, 검색·서식·체크리스트·알람·JSON 백업은 무료에도 들어 있습니다.
 - 문의는 쏙메모를 안내받은 경로로 연락해 주세요.
