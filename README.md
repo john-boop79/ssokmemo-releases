@@ -9,8 +9,8 @@
 
 | 파일 | 설명 | 크기 |
 | --- | --- | --- |
-| [SSOKMEMO-Setup-1.0.0.exe](https://ssokmemo.onrender.com/download/SSOKMEMO-Setup-1.0.0.exe) | 설치 프로그램. 시작 메뉴·바탕화면 바로가기와 제거 항목을 만듭니다. | 116 MB (110 MiB) |
-| [SSOKMEMO-Portable-1.0.0.exe](https://ssokmemo.onrender.com/download/SSOKMEMO-Portable-1.0.0.exe) | 무설치 포터블. 내려받은 파일을 그냥 실행하면 됩니다. | 76 MB (72 MiB) |
+| [SSOKMEMO-Setup-1.0.0.exe](https://ssokmemo.onrender.com/download/SSOKMEMO-Setup-1.0.0.exe) | 설치 프로그램. 시작 메뉴·바탕화면 바로가기와 제거 항목을 만듭니다. | 111 MB (110.7 MiB) |
+| [SSOKMEMO-Portable-1.0.0.exe](https://ssokmemo.onrender.com/download/SSOKMEMO-Portable-1.0.0.exe) | 무설치 포터블. 내려받은 파일을 그냥 실행하면 됩니다. | 72 MB (71.9 MiB) |
 
 두 파일 모두 같은 앱입니다. 한 번만 쓰거나 회사 PC처럼 설치가 막혀 있으면 **포터블**, 계속 쓰려면 **설치판**을 고르세요.
 최신 버전 안내와 바뀐 점은 [Releases](https://github.com/john-boop79/ssokmemo-releases/releases) 에 있습니다.
@@ -18,8 +18,8 @@
 ### 파일 확인값 (SHA-256)
 
 ```
-e1e8a63101c6506d51e2b8f7217f6e38ed16f1544f796fe6decc86f47fd12719  SSOKMEMO-Setup-1.0.0.exe
-329d117bc9525ed7bb90dbaf66c4c3e562b4ee0d196720da61aae470e7acdd1c  SSOKMEMO-Portable-1.0.0.exe
+19d409f5e07284be1db7a6b16b08eb1313461c74fcefec8b8034e6dea5b87b5e  SSOKMEMO-Setup-1.0.0.exe
+2c2e3e05aa3d8fde50b9bad4231eafb5971652c0e1ca0052af0ea7bd7cf5cb20  SSOKMEMO-Portable-1.0.0.exe
 ```
 
 ## 처음 실행할 때 — Windows SmartScreen 안내
@@ -34,12 +34,12 @@ e1e8a63101c6506d51e2b8f7217f6e38ed16f1544f796fe6decc86f47fd12719  SSOKMEMO-Setup
 
 ## 쓰는 법
 
-- 실행하면 화면 **오른쪽 끝에 얇은 손잡이**가 생깁니다. 마우스를 대면 메모 패널이 나오고,
-  마우스가 벗어나면 다시 접힙니다.
+- 실행하면 화면 **오른쪽 끝 가운데에 인덱스 색 탭 3개**가 생깁니다. 탭에 마우스를 대면 그 인덱스의
+  메모 패널이 나오고, 마우스가 벗어나면 다시 접힙니다. 탭 색·이름은 로그인한 계정의 인덱스를 따라갑니다.
 - 어느 프로그램을 쓰고 있든 **`Alt+Shift+M`** 으로 열고 접을 수 있습니다.
 - 창을 닫아도 종료되지 않고 **작업 표시줄 오른쪽 트레이 아이콘**에 남습니다. 아이콘을 누르면 다시 열립니다.
   완전히 끄려면 트레이 아이콘을 오른쪽 클릭 → **쏙메모 종료**.
-- 트레이 메뉴에서 **Windows 시작 시 자동 실행**, **가장자리 손잡이 보이기**, **자동 접기**를 켜고 끌 수 있습니다.
+- 트레이 메뉴에서 **Windows 시작 시 자동 실행**, **오른쪽 가장자리 인덱스 탭 보이기**, **자동 접기**를 켜고 끌 수 있습니다.
 - 계정으로 로그인하면 폰(웹)과 메모가 자동으로 동기화됩니다. 알람은 Windows 알림으로 뜹니다.
 - 첫 실행이 조금 느릴 수 있습니다. 무료 서버가 잠들어 있으면 **"쏙메모를 깨우는 중이에요"** 화면이
   최대 45초쯤 보인 뒤 열립니다.
