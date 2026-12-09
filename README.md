@@ -9,8 +9,8 @@
 
 | 파일 | 설명 | 크기 |
 | --- | --- | --- |
-| [SSOKMEMO-Setup-1.0.0.exe](https://ssokmemo.onrender.com/download/SSOKMEMO-Setup-1.0.0.exe) | 설치 프로그램. 시작 메뉴·바탕화면 바로가기와 제거 항목을 만듭니다. | 111 MB (110.7 MiB) |
-| [SSOKMEMO-Portable-1.0.0.exe](https://ssokmemo.onrender.com/download/SSOKMEMO-Portable-1.0.0.exe) | 무설치 포터블. 내려받은 파일을 그냥 실행하면 됩니다. | 72 MB (71.9 MiB) |
+| [SSOKMEMO-Setup-1.0.0.exe](https://ssokmemo.onrender.com/download/SSOKMEMO-Setup-1.0.0.exe) | 설치 프로그램. 시작 메뉴·바탕화면 바로가기와 제거 항목을 만듭니다. | 116,048,962 B (110.7 MiB) |
+| [SSOKMEMO-Portable-1.0.0.exe](https://ssokmemo.onrender.com/download/SSOKMEMO-Portable-1.0.0.exe) | 무설치 포터블. 내려받은 파일을 그냥 실행하면 됩니다. | 75,383,694 B (71.9 MiB) |
 
 두 파일 모두 같은 앱입니다. 한 번만 쓰거나 회사 PC처럼 설치가 막혀 있으면 **포터블**, 계속 쓰려면 **설치판**을 고르세요.
 최신 버전 안내와 바뀐 점은 [Releases](https://github.com/john-boop79/ssokmemo-releases/releases) 에 있습니다.
@@ -18,8 +18,8 @@
 ### 파일 확인값 (SHA-256)
 
 ```
-19d409f5e07284be1db7a6b16b08eb1313461c74fcefec8b8034e6dea5b87b5e  SSOKMEMO-Setup-1.0.0.exe
-2c2e3e05aa3d8fde50b9bad4231eafb5971652c0e1ca0052af0ea7bd7cf5cb20  SSOKMEMO-Portable-1.0.0.exe
+7ca7f0465bfc07c6dff41c35d67b00ea9e59c134485cb8508d10bc2ac48d59ef  SSOKMEMO-Setup-1.0.0.exe
+d2fe2acad63d732f422dfe34ea9daea9d28000c9bb4725abf9387e766ca8058f  SSOKMEMO-Portable-1.0.0.exe
 ```
 
 ## 처음 실행할 때 — Windows SmartScreen 안내
@@ -43,6 +43,17 @@
 - 계정으로 로그인하면 폰(웹)과 메모가 자동으로 동기화됩니다. 알람은 Windows 알림으로 뜹니다.
 - 첫 실행이 조금 느릴 수 있습니다. 무료 서버가 잠들어 있으면 **"쏙메모를 깨우는 중이에요"** 화면이
   최대 45초쯤 보인 뒤 열립니다.
+
+### 2026-12-10 다시 올린 빌드 — 꼭 새로 받아 주세요
+
+이전에 받은 파일은 **패널이 열려도 클릭·스크롤이 안 되던 문제**가 있었습니다. 지금 파일은 그 문제를
+고친 빌드입니다. 이미 설치했다면 **새로 내려받아 덮어 설치**해 주세요(설치 프로그램이 켜져 있던
+쏙메모를 먼저 닫고 설치합니다).
+
+- 설치 후 트레이 아이콘을 오른쪽 클릭했을 때 **`버전 1.0.0 (2026-12-10 빌드)`** 가 보이면 새 빌드입니다.
+- 고친 것: 대기/안내 화면이 창 전체를 드래그 영역으로 잡아 클릭·휠을 삼키던 문제, 포커스 없는 창으로
+  열려 휠·키보드가 먹지 않던 문제, DPI 배율(125%/150%)에서 창 크기를 반복해 바꾸며 생기던 입력 어긋남.
+  앱을 켜면 화면을 미리 불러 두어 첫 탭에 댈 때 빨리 열립니다.
 
 ## 참고
 
